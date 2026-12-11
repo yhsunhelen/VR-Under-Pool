@@ -1,0 +1,141 @@
+{
+ "units": "metres",
+ "tris": 9402,
+ "objects": [
+  {
+   "name": "Lot_Ground",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_DeckRemnant",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_DoorFragment",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_Door",
+   "role": "door_hinge_Z",
+   "blender_world_m": [
+    -0.6,
+    0.02,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_PoolBasin",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_RainWater",
+   "role": "water",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_Rubble",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_LifeguardChair",
+   "role": "decor",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_Hoarding",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_BannerScrap",
+   "role": "decor",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Lot_DistantCity",
+   "role": "static_far",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Ending_DoorAnchor",
+   "role": "ending_door_anchor",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "PlayerStart_Ending",
+   "role": "player_spawn",
+   "blender_world_m": [
+    0.0,
+    0.7,
+    0.0
+   ]
+  },
+  {
+   "name": "Audio_Wind",
+   "role": "audio_source_ambience",
+   "blender_world_m": [
+    0.0,
+    12.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Nav_TeleportArea_Lot",
+   "role": "teleport_area",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1024 @@
+{
+ "units": "metres",
+ "room_interior_m": [
+  14,
+  24,
+  6
+ ],
+ "pool_m": [
+  7,
+  16,
+  1.3
+ ],
+ "total_tris_before_subsurf": 25284,
+ "objects": [
+  {
+   "name": "Arch_Shell",
+   "role": "static",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 372
+  },
+  {
+   "name": "Arch_Ceiling",
+   "role": "static",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 12
+  },
+  {
+   "name": "Arch_PoolBasin",
+   "role": "static",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 1430
+  },
+  {
+   "name": "Arch_WindowFrames",
+   "role": "static",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 180
+  },
+  {
+   "name": "Arch_WindowGlass",
+   "role": "static_transparent",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 12
+  },
+  {
+   "name": "Exterior_Silhouettes",
+   "role": "exterior_cards",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 6
+  },
+  {
+   "name": "Arch_CeilingLightPanels",
+   "role": "static_emissive",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 72
+  },
+  {
+   "name": "Water_Surface",
+   "role": "water",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 4
+  },
+  {
+   "name": "Door_Entrance",
+   "role": "static",
+   "parent": "Architecture",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 108
+  },
+  {
+   "name": "Exit_DoorFrame",
+   "role": "static",
+   "parent": "Exit",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 36
+  },
+  {
+   "name": "Exit_Door",
+   "role": "door_hinge_Z",
+   "parent": "Exit",
+   "blender_world_m": [
+    -5.4,
+    24.0,
+    0.0
+   ],
+   "unity_world_m": [
+    5.4,
+    0.0,
+    -24.0
+   ],
+   "tris": 36
+  },
+  {
+   "name": "Exit_LightPanel",
+   "role": "static",
+   "parent": "Exit",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 12
+  },
+  {
+   "name": "Exit_Light_1",
+   "role": "indicator_light_1",
+   "parent": "Exit",
+   "blender_world_m": [
+    -5.31,
+    23.965,
+    2.6
+   ],
+   "unity_world_m": [
+    5.31,
+    2.6,
+    -23.965
+   ],
+   "tris": 528
+  },
+  {
+   "name": "Exit_Light_2",
+   "role": "indicator_light_2",
+   "parent": "Exit",
+   "blender_world_m": [
+    -4.97,
+    23.965,
+    2.6
+   ],
+   "unity_world_m": [
+    4.97,
+    2.6,
+    -23.965
+   ],
+   "tris": 528
+  },
+  {
+   "name": "Exit_Light_3",
+   "role": "indicator_light_3",
+   "parent": "Exit",
+   "blender_world_m": [
+    -4.63,
+    23.965,
+    2.6
+   ],
+   "unity_world_m": [
+    4.63,
+    2.6,
+    -23.965
+   ],
+   "tris": 528
+  },
+  {
+   "name": "Exit_Light_4",
+   "role": "indicator_light_4",
+   "parent": "Exit",
+   "blender_world_m": [
+    -4.29,
+    23.965,
+    2.6
+   ],
+   "unity_world_m": [
+    4.29,
+    2.6,
+    -23.965
+   ],
+   "tris": 528
+  },
+  {
+   "name": "Exit_Sign",
+   "role": "static",
+   "parent": "Exit",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 14
+  },
+  {
+   "name": "Exit_Trigger",
+   "role": "trigger_exit",
+   "parent": "Exit",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 12
+  },
+  {
+   "name": "Corridor_Anchor",
+   "role": "corridor_attach_point",
+   "parent": "Exit",
+   "blender_world_m": [
+    -4.8,
+    24.25,
+    0.0
+   ],
+   "unity_world_m": [
+    4.8,
+    0.0,
+    -24.25
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Banner_Opening",
+   "role": "banner",
+   "parent": "Narrative",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 216
+  },
+  {
+   "name": "Poster_Rules",
+   "role": "poster_swappable",
+   "parent": "Narrative",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 14
+  },
+  {
+   "name": "Roster_Board",
+   "role": "poster_swappable",
+   "parent": "Narrative",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 14
+  },
+  {
+   "name": "CRT_TV",
+   "role": "static",
+   "parent": "Narrative",
+   "blender_world_m": [
+    -6.5,
+    1.8,
+    2.0
+   ],
+   "unity_world_m": [
+    6.5,
+    2.0,
+    -1.8
+   ],
+   "tris": 36
+  },
+  {
+   "name": "CRT_Screen",
+   "role": "video_screen",
+   "parent": "CRT_TV",
+   "blender_world_m": [
+    -6.5,
+    1.8,
+    2.0
+   ],
+   "unity_world_m": [
+    6.5,
+    2.0,
+    -1.8
+   ],
+   "tris": 2
+  },
+  {
+   "name": "Clock_Body",
+   "role": "static",
+   "parent": "Narrative",
+   "blender_world_m": [
+    5.0,
+    24.0,
+    3.1
+   ],
+   "unity_world_m": [
+    -5.0,
+    3.1,
+    -24.0
+   ],
+   "tris": 236
+  },
+  {
+   "name": "Clock_HourHand",
+   "role": "clock_hand",
+   "parent": "Clock_Body",
+   "blender_world_m": [
+    5.0,
+    23.94,
+    3.1
+   ],
+   "unity_world_m": [
+    -5.0,
+    3.1,
+    -23.94
+   ],
+   "tris": 12
+  },
+  {
+   "name": "Clock_MinuteHand",
+   "role": "clock_hand",
+   "parent": "Clock_Body",
+   "blender_world_m": [
+    5.0,
+    23.94,
+    3.1
+   ],
+   "unity_world_m": [
+    -5.0,
+    3.1,
+    -23.94
+   ],
+   "tris": 12
+  },
+  {
+   "name": "FloorMark_Return",
+   "role": "decal",
+   "parent": "Narrative",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 2
+  },
+  {
+   "name": "Flyer_01",
+   "role": "decor",
+   "parent": "Narrative",
+   "blender_world_m": [
+    -4.4,
+    2.6,
+    0.0
+   ],
+   "unity_world_m": [
+    4.4,
+    0.0,
+    -2.6
+   ],
+   "tris": 2
+  },
+  {
+   "name": "Flyer_02",
+   "role": "decor",
+   "parent": "Narrative",
+   "blender_world_m": [
+    5.4,
+    9.5,
+    0.0
+   ],
+   "unity_world_m": [
+    -5.4,
+    0.0,
+    -9.5
+   ],
+   "tris": 2
+  },
+  {
+   "name": "Flyer_03",
+   "role": "decor",
+   "parent": "Narrative",
+   "blender_world_m": [
+    -1.6,
+    21.6,
+    0.0
+   ],
+   "unity_world_m": [
+    1.6,
+    0.0,
+    -21.6
+   ],
+   "tris": 2
+  },
+  {
+   "name": "PA_Speaker_1",
+   "role": "static",
+   "parent": "Narrative",
+   "blender_world_m": [
+    -7.0,
+    6.5,
+    4.3
+   ],
+   "unity_world_m": [
+    7.0,
+    4.3,
+    -6.5
+   ],
+   "tris": 14
+  },
+  {
+   "name": "Audio_PA_1",
+   "role": "audio_source_pa",
+   "parent": "Markers",
+   "blender_world_m": [
+    -6.7,
+    6.5,
+    4.2
+   ],
+   "unity_world_m": [
+    6.7,
+    4.2,
+    -6.5
+   ],
+   "tris": 0
+  },
+  {
+   "name": "PA_Speaker_2",
+   "role": "static",
+   "parent": "Narrative",
+   "blender_world_m": [
+    -7.0,
+    18.0,
+    4.3
+   ],
+   "unity_world_m": [
+    7.0,
+    4.3,
+    -18.0
+   ],
+   "tris": 14
+  },
+  {
+   "name": "Audio_PA_2",
+   "role": "audio_source_pa",
+   "parent": "Markers",
+   "blender_world_m": [
+    -6.7,
+    18.0,
+    4.2
+   ],
+   "unity_world_m": [
+    6.7,
+    4.2,
+    -18.0
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Cabinet_Kickboard",
+   "role": "kickboard_cabinet",
+   "parent": "TaskTargets",
+   "blender_world_m": [
+    -7.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    7.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 518
+  },
+  {
+   "name": "Socket_Kickboard_A",
+   "role": "xr_socket_kickboard",
+   "parent": "Cabinet_Kickboard",
+   "blender_world_m": [
+    -6.78,
+    8.016,
+    0.3
+   ],
+   "unity_world_m": [
+    6.78,
+    0.3,
+    -8.016
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Socket_Kickboard_B",
+   "role": "xr_socket_kickboard",
+   "parent": "Cabinet_Kickboard",
+   "blender_world_m": [
+    -6.78,
+    8.519,
+    0.3
+   ],
+   "unity_world_m": [
+    6.78,
+    0.3,
+    -8.519
+   ],
+   "tris": 0
+  },
+  {
+   "name": "ReturnZone_LaneRope",
+   "role": "return_zone_visual",
+   "parent": "TaskTargets",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 6640
+  },
+  {
+   "name": "ReturnZone_Trigger",
+   "role": "trigger_return_zone",
+   "parent": "TaskTargets",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 12
+  },
+  {
+   "name": "ReturnZone_Centre",
+   "role": "return_zone_centre",
+   "parent": "TaskTargets",
+   "blender_world_m": [
+    1.2,
+    5.6,
+    -0.15
+   ],
+   "unity_world_m": [
+    -1.2,
+    -0.15,
+    -5.6
+   ],
+   "tris": 0
+  },
+  {
+   "name": "LostFound_Box",
+   "role": "lost_and_found_box",
+   "parent": "TaskTargets",
+   "blender_world_m": [
+    -6.55,
+    3.0,
+    0.0
+   ],
+   "unity_world_m": [
+    6.55,
+    0.0,
+    -3.0
+   ],
+   "tris": 74
+  },
+  {
+   "name": "LostFound_Trigger",
+   "role": "trigger_lost_and_found",
+   "parent": "LostFound_Box",
+   "blender_world_m": [
+    -6.55,
+    3.0,
+    0.0
+   ],
+   "unity_world_m": [
+    6.55,
+    0.0,
+    -3.0
+   ],
+   "tris": 12
+  },
+  {
+   "name": "Item_Kickboard_A",
+   "role": "grab_kickboard",
+   "parent": "Interactables",
+   "blender_world_m": [
+    -5.3,
+    11.0,
+    0.018
+   ],
+   "unity_world_m": [
+    5.3,
+    0.018,
+    -11.0
+   ],
+   "tris": 188
+  },
+  {
+   "name": "Item_Kickboard_B",
+   "role": "grab_kickboard",
+   "parent": "Interactables",
+   "blender_world_m": [
+    1.6,
+    21.4,
+    0.018
+   ],
+   "unity_world_m": [
+    -1.6,
+    0.018,
+    -21.4
+   ],
+   "tris": 188
+  },
+  {
+   "name": "Item_SwimRing",
+   "role": "grab_return_zone",
+   "parent": "Interactables",
+   "blender_world_m": [
+    3.25,
+    12.4,
+    -0.12
+   ],
+   "unity_world_m": [
+    -3.25,
+    -0.12,
+    -12.4
+   ],
+   "tris": 1536
+  },
+  {
+   "name": "Item_FloatBall",
+   "role": "grab_return_zone",
+   "parent": "Interactables",
+   "blender_world_m": [
+    3.35,
+    16.6,
+    0.05
+   ],
+   "unity_world_m": [
+    -3.35,
+    0.05,
+    -16.6
+   ],
+   "tris": 1520
+  },
+  {
+   "name": "Lost_Goggles_Child",
+   "role": "grab_lost_item",
+   "parent": "Interactables",
+   "blender_world_m": [
+    -6.42,
+    13.43,
+    0.47
+   ],
+   "unity_world_m": [
+    6.42,
+    0.47,
+    -13.43
+   ],
+   "tris": 836
+  },
+  {
+   "name": "Chair_01",
+   "role": "decor",
+   "parent": "Props",
+   "blender_world_m": [
+    -6.45,
+    11.6,
+    0.0
+   ],
+   "unity_world_m": [
+    6.45,
+    0.0,
+    -11.6
+   ],
+   "tris": 492
+  },
+  {
+   "name": "Chair_02",
+   "role": "decor",
+   "parent": "Props",
+   "blender_world_m": [
+    -6.45,
+    13.4,
+    0.0
+   ],
+   "unity_world_m": [
+    6.45,
+    0.0,
+    -13.4
+   ],
+   "tris": 492
+  },
+  {
+   "name": "Chair_03",
+   "role": "decor",
+   "parent": "Props",
+   "blender_world_m": [
+    -6.45,
+    16.2,
+    0.0
+   ],
+   "unity_world_m": [
+    6.45,
+    0.0,
+    -16.2
+   ],
+   "tris": 492
+  },
+  {
+   "name": "Prop_RubberDuck",
+   "role": "decor_float",
+   "parent": "Props",
+   "blender_world_m": [
+    2.4,
+    9.3,
+    -0.12
+   ],
+   "unity_world_m": [
+    -2.4,
+    -0.12,
+    -9.3
+   ],
+   "tris": 2640
+  },
+  {
+   "name": "Prop_LifeguardChair",
+   "role": "decor",
+   "parent": "Props",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 292
+  },
+  {
+   "name": "Arch_Fixtures",
+   "role": "static",
+   "parent": "Props",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 4304
+  },
+  {
+   "name": "Decals_Wear",
+   "role": "decal",
+   "parent": "Narrative",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 44
+  },
+  {
+   "name": "PlayerStart",
+   "role": "player_spawn",
+   "parent": "Markers",
+   "blender_world_m": [
+    -4.8,
+    1.2,
+    0.0
+   ],
+   "unity_world_m": [
+    4.8,
+    0.0,
+    -1.2
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Home_Item_Kickboard_A",
+   "role": "item_respawn_point",
+   "parent": "Markers",
+   "blender_world_m": [
+    -5.3,
+    11.0,
+    0.018
+   ],
+   "unity_world_m": [
+    5.3,
+    0.018,
+    -11.0
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Home_Item_Kickboard_B",
+   "role": "item_respawn_point",
+   "parent": "Markers",
+   "blender_world_m": [
+    1.6,
+    21.4,
+    0.018
+   ],
+   "unity_world_m": [
+    -1.6,
+    0.018,
+    -21.4
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Home_Item_SwimRing",
+   "role": "item_respawn_point",
+   "parent": "Markers",
+   "blender_world_m": [
+    3.25,
+    12.4,
+    -0.12
+   ],
+   "unity_world_m": [
+    -3.25,
+    -0.12,
+    -12.4
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Home_Item_FloatBall",
+   "role": "item_respawn_point",
+   "parent": "Markers",
+   "blender_world_m": [
+    3.35,
+    16.6,
+    0.05
+   ],
+   "unity_world_m": [
+    -3.35,
+    0.05,
+    -16.6
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Home_Lost_Goggles_Child",
+   "role": "item_respawn_point",
+   "parent": "Markers",
+   "blender_world_m": [
+    -6.42,
+    13.43,
+    0.47
+   ],
+   "unity_world_m": [
+    6.42,
+    0.47,
+    -13.43
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Audio_Water_Ambience",
+   "role": "audio_source_ambience",
+   "parent": "Markers",
+   "blender_world_m": [
+    0.5,
+    12.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.5,
+    0.0,
+    -12.0
+   ],
+   "tris": 0
+  },
+  {
+   "name": "Nav_TeleportArea_Deck",
+   "role": "teleport_area",
+   "parent": "Markers",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "unity_world_m": [
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "tris": 8
+  }
+ ]
+}

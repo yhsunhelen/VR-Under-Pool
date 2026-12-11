@@ -1,0 +1,240 @@
+{
+ "units": "metres",
+ "tris": 2184,
+ "objects": [
+  {
+   "name": "Corr_Shell",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Ceiling",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_DoorFrames",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corridor_EndDoor",
+   "role": "door_hinge_Z",
+   "blender_world_m": [
+    7.12,
+    5.3,
+    0.0
+   ]
+  },
+  {
+   "name": "Corridor_EndSign",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_CeilingTubes",
+   "role": "static_emissive",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Lockers",
+   "role": "decor",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Locker_Chen_Door",
+   "role": "decor",
+   "blender_world_m": [
+    -0.45,
+    1.75,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_CleaningCart",
+   "role": "decor_player_cart",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Radio",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Audio_Radio",
+   "role": "audio_source_pa",
+   "blender_world_m": [
+    1.52,
+    5.2,
+    1.6
+   ]
+  },
+  {
+   "name": "Corr_Calendar",
+   "role": "poster_swappable",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_StaffBoard",
+   "role": "poster_swappable",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Sign_NoRunning",
+   "role": "static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Bench",
+   "role": "decor",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Clock",
+   "role": "static",
+   "blender_world_m": [
+    6.2,
+    6.8,
+    2.2
+   ]
+  },
+  {
+   "name": "Corr_Clock_Hour",
+   "role": "clock_hand",
+   "blender_world_m": [
+    6.2,
+    6.755,
+    2.2
+   ]
+  },
+  {
+   "name": "Corr_Clock_Minute",
+   "role": "clock_hand",
+   "blender_world_m": [
+    6.2,
+    6.755,
+    2.2
+   ]
+  },
+  {
+   "name": "Corr_Decals_Damp",
+   "role": "decal",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Corr_Crust",
+   "role": "growth_static",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Audio_Drip",
+   "role": "audio_source_drip",
+   "blender_world_m": [
+    2.4,
+    5.9,
+    2.6
+   ]
+  },
+  {
+   "name": "Corridor_Anchor",
+   "role": "corridor_attach_point",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "NextRoom_Anchor",
+   "role": "next_room_entrance",
+   "blender_world_m": [
+    7.3,
+    5.9,
+    0.0
+   ]
+  },
+  {
+   "name": "CorridorEnd_Trigger",
+   "role": "trigger_corridor_end",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Nav_TeleportArea_Corridor",
+   "role": "teleport_area",
+   "blender_world_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Audio_TubeHum",
+   "role": "audio_source_ambience",
+   "blender_world_m": [
+    2.5,
+    5.9,
+    2.5
+   ]
+  }
+ ]
+}

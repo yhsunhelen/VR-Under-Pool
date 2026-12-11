@@ -1,0 +1,11 @@
+Water audio selected by the project owner, 2026-11-14
+
+Walking / wading: Water, Gentle Movement — Daen23 (Freesound), via Pixabay freesound_community, ID 29278.
+https://pixabay.com/sound-effects/household-water-gentle-movement-29278/
+Background: Gentle lapping lake water waves cottage 24 96 180721 — TRP (Freesound), via Pixabay freesound_community, ID 54836.
+https://pixabay.com/sound-effects/film-special-effects-gentle-lapping-lake-water-waves-cottage-24-96-180721-54836/
+Both download pages identify Pixabay Content License: https://pixabay.com/service/license-summary/
+
+Edits: mono conversion for spatial playback, high/low-pass filtering, gentle peak reduction, level adjustment, loop crossfades, short fades on footstep excerpts.
+Original downloads preserved under SourceAssets/WaterAudio_Pixabay. Existing Unity asset GUIDs preserved.
+AI assisted implementation and audio processing; disclose external resources in the assignment video.
