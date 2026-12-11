@@ -50,7 +50,8 @@
     "com.unity.xr.interaction.toolkit": "3.7.0",
     "com.unity.xr.openxr": "1.19.0",
     "com.meta.xr.sdk.core": "209.0.0",
-    "com.meta.xr.sdk.interaction.ovr": "209.0.0"
+    "com.meta.xr.sdk.interaction.ovr": "209.0.0",
+    "com.unity.recorder": "5.1.6"
   },
   "scopedRegistries": [
     {

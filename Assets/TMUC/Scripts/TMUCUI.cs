@@ -152,9 +152,12 @@ namespace TMUC
             }
         }
         /// <summary>True on the frame the object is pressed. hovered: the player is pointing at / touching it.</summary>
+        /// <summary>Editor demo recording only: the collider the autopilot "clicks" this frame.</summary>
+        public static Collider PilotPress;
         public static bool Pressed(Collider c, float range, out bool hovered)
         {
             hovered = false;
+            if (c && PilotPress == c) { PilotPress = null; hovered = true; return true; }
             if (!c || GameSession.Paused) return false;
             if (TMUCUI.DesktopView)
             {

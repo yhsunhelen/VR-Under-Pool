@@ -13,8 +13,18 @@ namespace TMUC
         Quaternion rotation;
         Vector3 grabOffset;
         void Start() { view = GetComponentInChildren<Camera>(); }
+        static bool pilot;
+        /// <summary>Editor demo recording only: hold this body as if the mouse had grabbed it (until ForceRelease).</summary>
+        public static void PilotHold(Rigidbody body)
+        {
+            var d = FindAnyObjectByType<DesktopObjectInteraction>(); if (!d || !body) return;
+            d.Release(); HeldBody = body; pilot = true; d.wasKinematic = body.isKinematic;
+            if (!body.isKinematic) { body.linearVelocity = Vector3.zero; body.angularVelocity = Vector3.zero; }
+            body.isKinematic = true;
+        }
         void Update()
         {
+            if (pilot) return;   // the demo autopilot is holding something; ShiftTasks or the pilot lets go
             var mouse = Mouse.current;
             if (!view || mouse == null) return;
             if (GameSession.Paused || DesktopFallback.HeadsetTracked()) { Release(); return; }
@@ -48,6 +58,7 @@ namespace TMUC
         public static void ForceRelease() { var d = FindAnyObjectByType<DesktopObjectInteraction>(); if (d) d.Release(); }
         void Release()
         {
+            pilot = false;
             if (!HeldBody) return;
             var body = HeldBody; HeldBody = null;
             // LevelFloat resumes its own tether/float logic after release.
@@ -57,6 +68,6 @@ namespace TMUC
         }
         void OnDisable() { Release(); }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void Reset() { HeldBody = null; }
+        static void Reset() { HeldBody = null; pilot = false; }
     }
 }
