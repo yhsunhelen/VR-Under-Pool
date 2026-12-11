@@ -2,6 +2,11 @@
 
 A first-person VR narrative set in a shuttered aquatic center. You arrive for a maintenance shift, learn the job from a recruitment VHS, and clear three increasingly altered pool halls. A child's goggles reveal another version of the building: water vanishes, traces surface in the corridors, and a trail of memory tiles leads to a missing child's slippers.
 
+## Quest playthrough
+
+[Watch the 6-minute Quest capture](media/TMUC-Quest-Playthrough.mp4). The soundtrack was reconstructed from the game's audio assets and synchronized to the recorded footage.
+
+
 ## The experience
 
 - **Clock in.** Watch the recruitment tape and practice movement and object interaction before entering the first pool.
